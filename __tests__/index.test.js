@@ -12,9 +12,9 @@ describe("This is the test for the Node Js Web Server", () => {
     expect(response.statusCode).toBe(200);
   });
 
-  test("Should contain 'web server' in response body", async () => {
+  test("Should contain 'Mr. Ben' in response body", async () => {
     const response = await request(app).get("/");
 
-    expect(response.text).toContain("web server");
+    expect(response.text).toContain("Mr. Ben");
   });
 });
